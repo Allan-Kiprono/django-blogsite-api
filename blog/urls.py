@@ -6,7 +6,7 @@ router = DefaultRouter()
 router.register(r'posts', PostViewSet)
 router.register(r'comments', CommentViewSet)
 router.register(r'categories', CategoryViewSet)
-router.register(r'categories', ProfileViewSet)
+router.register(r'profiles', ProfileViewSet)
 
 urlpatterns = [
     path('', include(router.urls))
